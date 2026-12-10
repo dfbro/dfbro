@@ -1,6 +1,9 @@
 name: Update README cards
 
 on:
+  push:
+    paths-ignore:
+      - "profile/**"
   schedule:
     - cron: "0 0 * * *" # Runs once daily at midnight
   workflow_dispatch:
@@ -21,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=7&theme=dark&border_radius=4.5&card_width=495
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=7&theme=dark&border_radius=4.5&card_width=495&bg_color=09090b&border_color=27272a
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
