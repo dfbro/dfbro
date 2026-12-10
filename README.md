@@ -41,3 +41,4 @@ I'm an IT student from Malang, Indonesia, focused on cloud computing and cloud a
 ## 📊 &nbsp;Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=dfbro&theme=dark&background=09090b&border=27272a&ring=34d399&fire=34d399&currStreakLabel=34d399&sideLabels=a1a1aa&dates=71717a&currStreakNum=f4f4f5&sideNums=f4f4f5&stroke=27272a)
+![Top Language](./profile/top-langs.svg)
